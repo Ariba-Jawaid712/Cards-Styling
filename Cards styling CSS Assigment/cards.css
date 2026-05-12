@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: whitesmoke;
+    padding: 20px;
+}
+
+.container{ 
+    display: flex;
+    flex-wrap: wrap;
+     justify-content: center;
+      gap: 40px; 
+      max-width: 1000px;
+}
+
+.feedback-form{
+    width: 100%;
+    max-width: 420px;
+    margin: 60px auto;
+    padding: 35px;
+    background: #1e293b;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0,255,200,0.3);
+}
+
+.feedback-form h1{
+    text-align: center;
+    color: aqua;
+    margin-bottom: 25px;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.feedback-form input,
+.feedback-form select,
+.feedback-form textarea{
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background: #334155;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.feedback-form input::placeholder,
+.feedback-form textarea::placeholder{
+    color: #cbd5e1;
+}
+
+.feedback-form input:focus,
+.feedback-form select:focus,
+.feedback-form textarea:focus{
+    border-color: aqua;
+    box-shadow: 0 0 12px aqua;
+    outline: none;
+}
+
+.feedback-form textarea{
+    height: 120px;
+    resize: none;
+}
+
+.feedback-form button{
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 12px;
+    background: aqua;
+    color: #0f172a;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.feedback-form button:hover{
+    background: #00ffff;
+    transform: scale(1.05);
+    box-shadow: 0 0 18px aqua;
+}
+
+.card{
+    background-color: aquamarine;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    padding: 20px;
+    text-align: center;
+    width: 250px;
+    transition: 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.card h2{
+    margin: 15px 0;
+    color: black;
+}
+
+.card p{
+    color: rgb(25, 19, 12);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card button{
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.card button:hover{
+    background-color: aqua;
+}
